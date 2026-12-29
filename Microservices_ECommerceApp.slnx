@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Order.API/Order.API.csproj" />
+  <Project Path="Payment.API/Payment.API.csproj" Id="f309c167-ddbf-44b0-a96c-59a08d2050a4" />
+  <Project Path="Shared/Shared.csproj" />
+  <Project Path="Stock.API/Stock.API.csproj" />
+</Solution>

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "TAnlwfAvnPA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\MONSTER\\Desktop\\Microservice_Architecture_Communication_Models\\Microservices_ECommerceApp\\Payment.API\\Payment.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MONSTER\\.nuget\\packages\\masstransit\\9.3.1\\masstransit.9.3.1.nupkg.sha512",
+    "C:\\Users\\MONSTER\\.nuget\\packages\\masstransit.abstractions\\9.3.1\\masstransit.abstractions.9.3.1.nupkg.sha512",
+    "C:\\Users\\MONSTER\\.nuget\\packages\\masstransit.rabbitmq\\9.3.1\\masstransit.rabbitmq.9.3.1.nupkg.sha512",
+    "C:\\Users\\MONSTER\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
+    "C:\\Users\\MONSTER\\.nuget\\packages\\rabbitmq.client\\7.3.0\\rabbitmq.client.7.3.0.nupkg.sha512",
+    "C:\\Users\\MONSTER\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\10.3.1\\swashbuckle.aspnetcore.swagger.10.3.1.nupkg.sha512",
+    "C:\\Users\\MONSTER\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\10.3.1\\swashbuckle.aspnetcore.swaggergen.10.3.1.nupkg.sha512",
+    "C:\\Users\\MONSTER\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.3.1\\swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,10 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "Stock Microservice",
+    "description": "Stock API",
+    "version": "v1"
+  },
+  "paths": { },
+  "components": { }
+}

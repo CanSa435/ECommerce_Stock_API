@@ -1,0 +1,183 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Payment.API/1.0.0": {
+        "dependencies": {
+          "MassTransit.RabbitMQ": "9.3.1",
+          "Shared": "1.0.0",
+          "Swashbuckle.AspNetCore.SwaggerGen": "10.3.1",
+          "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1"
+        },
+        "runtime": {
+          "Payment.API.dll": {}
+        }
+      },
+      "MassTransit/9.3.1": {
+        "dependencies": {
+          "MassTransit.Abstractions": "9.3.1"
+        },
+        "runtime": {
+          "lib/net10.0/MassTransit.dll": {
+            "assemblyVersion": "9.3.1.0",
+            "fileVersion": "9.3.1.0",
+            "localPath": "MassTransit.dll"
+          }
+        }
+      },
+      "MassTransit.Abstractions/9.3.1": {
+        "runtime": {
+          "lib/net10.0/MassTransit.Abstractions.dll": {
+            "assemblyVersion": "9.3.1.0",
+            "fileVersion": "9.3.1.0",
+            "localPath": "MassTransit.Abstractions.dll"
+          }
+        }
+      },
+      "MassTransit.RabbitMQ/9.3.1": {
+        "dependencies": {
+          "MassTransit": "9.3.1",
+          "RabbitMQ.Client": "7.3.0"
+        },
+        "runtime": {
+          "lib/net10.0/MassTransit.RabbitMqTransport.dll": {
+            "assemblyVersion": "9.3.1.0",
+            "fileVersion": "9.3.1.0",
+            "localPath": "MassTransit.RabbitMqTransport.dll"
+          }
+        }
+      },
+      "Microsoft.OpenApi/2.7.5": {
+        "runtime": {
+          "lib/net8.0/Microsoft.OpenApi.dll": {
+            "assemblyVersion": "2.7.5.0",
+            "fileVersion": "2.7.5.0",
+            "localPath": "Microsoft.OpenApi.dll"
+          }
+        }
+      },
+      "RabbitMQ.Client/7.3.0": {
+        "runtime": {
+          "lib/net8.0/RabbitMQ.Client.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.3.0.0",
+            "localPath": "RabbitMQ.Client.dll"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.Swagger/10.3.1": {
+        "dependencies": {
+          "Microsoft.OpenApi": "2.7.5"
+        },
+        "runtime": {
+          "lib/net10.0/Swashbuckle.AspNetCore.Swagger.dll": {
+            "assemblyVersion": "10.3.1.0",
+            "fileVersion": "10.3.1.3201",
+            "localPath": "Swashbuckle.AspNetCore.Swagger.dll"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerGen/10.3.1": {
+        "dependencies": {
+          "Swashbuckle.AspNetCore.Swagger": "10.3.1"
+        },
+        "runtime": {
+          "lib/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
+            "assemblyVersion": "10.3.1.0",
+            "fileVersion": "10.3.1.3201",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerGen.dll"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerUI/10.3.1": {
+        "runtime": {
+          "lib/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
+            "assemblyVersion": "10.3.1.0",
+            "fileVersion": "10.3.1.3201",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerUI.dll"
+          }
+        }
+      },
+      "Shared/1.0.0": {
+        "runtime": {
+          "Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Payment.API/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MassTransit/9.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Vo+5k+cluu2BuN1SItbiFN9KBGMGXNlA1r2GPz9UXKiJ86M8UKi7109Bnm1zLPgbiwB6mdB41gUDrbTXzgmvyA==",
+      "path": "masstransit/9.3.1",
+      "hashPath": "masstransit.9.3.1.nupkg.sha512"
+    },
+    "MassTransit.Abstractions/9.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2M/xF6H2BrTPARD2LAKMl3N7l7eoBfXl2a8Nmn6wTldqOFve701zp+SASooeVGOmTRsjsCe4RB9grAsba6x5Yw==",
+      "path": "masstransit.abstractions/9.3.1",
+      "hashPath": "masstransit.abstractions.9.3.1.nupkg.sha512"
+    },
+    "MassTransit.RabbitMQ/9.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tyjSZE6nTudQupVDCI+KKvwoGN8FcFrhH6/xzZHN/tn+p8nBl3u17ZJlrQOp9qPrh/7N1WSVAcnBmQu6xIxD1A==",
+      "path": "masstransit.rabbitmq/9.3.1",
+      "hashPath": "masstransit.rabbitmq.9.3.1.nupkg.sha512"
+    },
+    "Microsoft.OpenApi/2.7.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0FA67RSnRM4tcBKqiqVu/HPdZ9+QOKbmeRjxRUGTCjPU4C0bmUhd97Dso7Yild5P7nOV6GxJ2xrK0Kv/O9xp0w==",
+      "path": "microsoft.openapi/2.7.5",
+      "hashPath": "microsoft.openapi.2.7.5.nupkg.sha512"
+    },
+    "RabbitMQ.Client/7.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6bAg8jxUdOw6exxmaOIpE9QiNr8+rUAaJZrAezxf3RaRJ+YnHgOh7pqqsMaTNHPL7wj8FSNAOtzGoWxSHuqsqw==",
+      "path": "rabbitmq.client/7.3.0",
+      "hashPath": "rabbitmq.client.7.3.0.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.Swagger/10.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZBsi9PZbuy25lUIs+4/V8pmuMqospRAX9zVmxzCm1ZRyKiXjsUL9YCyqdi7ezfDwxKuef6P0fUgVan9sLRcDJA==",
+      "path": "swashbuckle.aspnetcore.swagger/10.3.1",
+      "hashPath": "swashbuckle.aspnetcore.swagger.10.3.1.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerGen/10.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DMamYj+m40rOgnGdAp+4iQ+NXIMup2oYVs/zIOZtal0Dar6CXjCF9/SkepEn42TKNO29wAx0xyLfOXj1VjEIXg==",
+      "path": "swashbuckle.aspnetcore.swaggergen/10.3.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggergen.10.3.1.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerUI/10.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kXuMIVJBDD6qMwG78VUrKy4x5Ke98HU0Q023Sf2iSBO/x45c5BuByYPAExIs9UeVsjdGGgvLWU5jK8l6MO2Z0Q==",
+      "path": "swashbuckle.aspnetcore.swaggerui/10.3.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512"
+    },
+    "Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

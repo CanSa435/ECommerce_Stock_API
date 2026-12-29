@@ -1,0 +1,15 @@
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Payment.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Payment.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Payment.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Payment.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MONSTER\Desktop\Microservice_Architecture_Communication_Models\Microservices_ECommerceApp\Stock.API\obj\Debug\net10.0\staticwebassets.build.json
